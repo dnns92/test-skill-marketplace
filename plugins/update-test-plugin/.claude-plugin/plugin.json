@@ -1,0 +1,9 @@
+{
+  "name": "update-test-plugin",
+  "description": "Test plugin with versioned skills for validating update handling",
+  "version": "1.0.0",
+  "author": {
+    "name": "dnns92"
+  },
+  "skills": "skills/"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "test-skill-marketplace",
+  "description": "A test marketplace for validating skill plugin updates in VS Code agent",
+  "owner": {
+    "name": "dnns92"
+  },
+  "plugins": [
+    {
+      "name": "update-test-plugin",
+      "source": "./plugins/update-test-plugin",
+      "description": "Test plugin with versioned skills — bump version in plugin.json to test update handling",
+      "version": "1.0.0",
+      "author": {
+        "name": "dnns92"
+      },
+      "keywords": ["test", "updates", "skills"],
+      "category": "testing"
+    }
+  ]
+}

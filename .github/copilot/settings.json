@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "test-skill-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "dnns92/test-skill-marketplace"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "update-test-plugin@test-skill-marketplace": true
+  }
+}
